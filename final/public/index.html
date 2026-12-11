@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop Checkout</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <div class="brand">
+          <div class="brand-mark">S</div>
+          <span>ShopCart</span>
+        </div>
+
+        <div class="header-actions">
+          <a class="orders-link" href="./order.html">Orders</a>
+          <div class="cart-pill">
+            Cart <strong id="cart-count">0</strong>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container page">
+      <section class="products-section">
+        <div class="section-header">
+          <h2>Featured products</h2>
+          <span>Fast checkout</span>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <article class="product-card" data-id="6a74dd01bc6d4d25cf047155" data-name="Wireless Headphones" data-price="1499">
+            <div class="product-image">
+              <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcT-svRY6H4qLvfQbd81BR4bOFuHaGCvqiLzd5LP0yzGk5APQOJ53nBPKO04zOX-64Bz9K0eOkM-95Pha1VhmGrIDHD4D1eKuGQ51mhTeI-hsc5yVSrng--4Ew" alt="Wireless Headphones" />
+            </div>
+            <div class="product-content">
+              <div class="product-meta">
+                <span class="product-tag">Audio</span>
+                <span class="product-price">₹1499</span>
+              </div>
+              <h3>Wireless Headphones</h3>
+              <p>Rich sound, deep bass, and long battery life for all-day listening.</p>
+              <button class="add-btn" type="button">Add to cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="6a74dd6ebc6d4d25cf047157" data-name="Smart Watch" data-price="2499">
+            <div class="product-image">
+              <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTwdTFzsRfyFpMXavREdxCs_ATtUdYCR2G6CY05TKMks6M4uyNNak2gLeUQjC31y-4tkgOd69YN62OM9oHhBf82fTqhnDuATj2Rk83tiZYZQjozMMoSdfG0" alt="Smart Watch" />
+            </div>
+            <div class="product-content">
+              <div class="product-meta">
+                <span class="product-tag">Wearables</span>
+                <span class="product-price">₹2499</span>
+              </div>
+              <h3>Smart Watch</h3>
+              <p>Track fitness, wellness, and notifications with premium design.</p>
+              <button class="add-btn" type="button">Add to cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="6a875bf23332f710d395c1d3" data-name="Premium Backpack" data-price="1299">
+            <div class="product-image">
+              <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSQSy7g9Cp12CbH74jEbapnpxkXE_9fmOSnwnnvlXUzSlvohf6DEC-hjtav1-ytB0C2ttVDmvBirPWaz1IpmX-kwBgEsM4jsG12aDqw_Xcb2o2OeNyuRBAj" alt="Premium Backpack" />
+            </div>
+            <div class="product-content">
+              <div class="product-meta">
+                <span class="product-tag">Travel</span>
+                <span class="product-price">₹1299</span>
+              </div>
+              <h3>Premium Backpack</h3>
+              <p>Water-resistant storage with comfort-focused support and multiple pockets.</p>
+              <button class="add-btn" type="button">Add to cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="6a875df13332f710d395c1d4" data-name="Mechanical Keyboard" data-price="1999">
+            <div class="product-image">
+              <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRNGafPiVocZoDlTRX7lgQFmV_Rtv1H1pFpiBJW6Jw3DulRNf_1t8N3wsqm9KmgslZSWGaw73AK9HoAkHh03RmWo2ImhPtxiJ_GN7iLJHwUuSM6dVI4GTJOeg" alt="Mechanical Keyboard" />
+            </div>
+            <div class="product-content">
+              <div class="product-meta">
+                <span class="product-tag">Gaming</span>
+                <span class="product-price">₹1999</span>
+              </div>
+              <h3>Mechanical Keyboard</h3>
+              <p>Responsive keys and a sleek layout built for speed and comfort.</p>
+              <button class="add-btn" type="button">Add to cart</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <aside class="cart-section">
+        <h3>Your cart</h3>
+
+        <ul class="cart-items" id="cartItems">
+          <li class="empty-cart">Your cart is empty.</li>
+        </ul>
+
+        <div class="summary">
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="subtotal">₹0</span>
+          </div>
+          <div class="summary-row total">
+            <span>Total</span>
+            <span id="total">₹0</span>
+          </div>
+
+          <button class="pay-btn" id="payBtn" type="button">Pay with Razorpay</button>
+          <button class="secondary-btn" id="clearCartBtn" type="button">Clear cart</button>
+        </div>
+      </aside>
+    </main>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
